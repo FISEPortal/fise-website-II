@@ -1,0 +1,22 @@
+# Jekyll settings for fise.tech (GitHub Pages builds the site with Jekyll).
+# Pages without front matter, such as consentauth/index.html, are copied as they are.
+title: FISE Technologies
+description: Articles from FISE Technologies, the makers of ConsentAuth.
+url: https://fise.tech
+baseurl: ""
+lang: en_US
+
+plugins:
+  - jekyll-feed
+
+feed:
+  path: articles/feed.xml
+
+# Every file in _posts is an article, published at /articles/<file name without the date>/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: article
+      permalink: /articles/:title/

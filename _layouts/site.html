@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{%- assign page_title = page.title | default: "Articles" %}
+<title>{{ page_title }} | FISE Technologies</title>
+{%- assign page_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 200 %}
+<meta name="description" content="{{ page_description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="{% if page.layout == 'article' %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ page_description | escape }}">
+<meta property="og:image" content="{{ page.image | default: '/images/consentauth-og.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+{% feed_meta %}
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/articles.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a href="/consentauth/" class="brand"><img src="/images/consentauth-mark.png" alt="FISE Technologies" width="123" height="128"><span><b>Consent</b><span>Auth</span></span></a>
+    <div class="navlinks">
+      <a href="/consentauth/">ConsentAuth</a>
+      <a href="/articles/"{% if page.url == "/articles/" %} aria-current="page"{% endif %}>Articles</a>
+    </div>
+    <a class="btn btn-primary" href="https://calendar.proton.me/bookings#QBH3dyY5qPnpiPmmttFG3xwj5f04EwBrR3W5FQiMUPM=" target="_blank" rel="noopener noreferrer"><span class="nav-long">Book a free review</span><span class="nav-short">Book review</span></a>
+  </div>
+</nav>
+
+<main id="content">
+{{ content }}
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><b class="ink">ConsentAuth</b> by FISE Technologies Inc. © {{ site.time | date: "%Y" }}. All rights reserved.</p>
+      <p>FISE Technologies is not a law firm. This webpage is not legal advice.</p>
+    </div>
+    <p><a href="mailto:support@fise.tech">support@fise.tech</a> · <a href="/articles/">Articles</a> · <a href="/privacy-policy-May2026.html">Privacy policy</a></p>
+  </div>
+</footer>
+</body>
+</html>
