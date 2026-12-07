@@ -1,0 +1,24 @@
+---
+layout: site
+title: Articles
+description: Articles from FISE Technologies about health data, permissions and neural data.
+---
+<section class="articles">
+  <div class="wrap narrow">
+    <h1 class="h2">Articles</h1>
+    {%- if site.posts.size > 0 %}
+    <ul class="list">
+      {%- for post in site.posts %}
+      <li>
+        <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+        <p class="meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+        <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    <p class="empty">No articles yet.</p>
+    {%- endif %}
+    <p class="feed"><a href="/articles/feed.xml">Follow the articles in a feed reader</a></p>
+  </div>
+</section>
