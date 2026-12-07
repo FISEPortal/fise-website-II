@@ -1,0 +1,78 @@
+# The ConsentAuth waiting list Worker (_worker/).
+# Pull requests: run the tests, and check that the form points to the real Worker address.
+# Pushes to main that change _worker/: also create the database table if needed and deploy the Worker.
+# Needs, in the repository's GitHub settings:
+#   secret   CLOUDFLARE_API_TOKEN         (Cloudflare API token: Workers Scripts Edit and D1 Edit)
+#   variable CLOUDFLARE_ACCOUNT_ID
+#   variable CLOUDFLARE_D1_DATABASE_ID    (the "fise-waitlist" D1 database)
+name: Waiting list
+
+on:
+  pull_request:
+    paths:
+      - "_worker/**"
+      - "consentauth/index.html"
+      - ".github/workflows/waiting-list.yml"
+  push:
+    branches: [main]
+    paths:
+      - "_worker/**"
+      - ".github/workflows/waiting-list.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: waiting-list-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: _worker
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - name: The form posts to the real Worker address
+        run: |
+          if grep -q "ACCOUNT-SUBDOMAIN" ../consentauth/index.html; then
+            echo "::error file=consentauth/index.html::The waiting list form still has the ACCOUNT-SUBDOMAIN placeholder. Put in the Cloudflare workers.dev subdomain."
+            exit 1
+          fi
+
+  deploy:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: _worker
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      D1_ID: ${{ vars.CLOUDFLARE_D1_DATABASE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Check the Cloudflare settings are in place
+        run: |
+          missing=""
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || missing="$missing secret CLOUDFLARE_API_TOKEN;"
+          [ -n "$CLOUDFLARE_ACCOUNT_ID" ] || missing="$missing variable CLOUDFLARE_ACCOUNT_ID;"
+          [ -n "$D1_ID" ] || missing="$missing variable CLOUDFLARE_D1_DATABASE_ID;"
+          if [ -n "$missing" ]; then echo "::error::Missing in the repository settings:$missing"; exit 1; fi
+      - name: Point wrangler.toml at the database
+        run: sed -i "s/^database_id = \"local-only\"$/database_id = \"$D1_ID\"/" wrangler.toml && grep -q "$D1_ID" wrangler.toml
+      - name: Create or update the database table
+        run: npx wrangler d1 migrations apply fise-waitlist --remote
+      - name: Deploy the Worker
+        run: npx wrangler deploy

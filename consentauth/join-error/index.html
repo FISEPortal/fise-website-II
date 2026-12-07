@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Please check your email address | ConsentAuth</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" href="../../images/favicon.png">
+<link rel="stylesheet" href="../../css/fonts.css">
+<style>
+:root { --ink: #1E3A5F; --body: #475569; --muted: #64748B; --surface: #F8FAFC; --line: #E2E8F0; --brand: #0F766E; --brand-dark: #115E59; --accent: #06B6D4; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--surface); color: var(--body); font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif; font-size: 17px; line-height: 1.6; }
+header { background: #fff; border-bottom: 1px solid var(--line); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+header .wrap { height: 76px; display: flex; align-items: center; }
+.brand { font-family: "Outfit", "Helvetica Neue", Arial, sans-serif; font-size: 24px; color: var(--ink); text-decoration: none; letter-spacing: -0.02em; }
+.brand b { font-weight: 800; } .brand span { font-weight: 500; }
+main { flex: 1; padding: 96px 0; }
+h1 { font-family: "Outfit", "Helvetica Neue", Arial, sans-serif; color: var(--ink); font-size: clamp(34px, 5vw, 50px); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; margin: 0; }
+p { margin: 20px 0 0; max-width: 60ch; }
+a { color: var(--brand); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 14px 28px; margin-top: 32px; border-radius: 10px; background: var(--brand); color: #fff; font-weight: 600; text-decoration: none; }
+.btn:hover { background: var(--brand-dark); }
+footer { background: #fff; border-top: 1px solid var(--line); padding: 32px 0; font-size: 14px; color: var(--muted); }
+footer p { margin: 0; }
+@media (max-width: 720px) { .wrap { padding: 0 16px; } main { padding: 64px 0; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../"><b>Consent</b><span>Auth</span></a></div></header>
+<main>
+  <div class="wrap">
+    <h1>Please check your email address</h1>
+    <p>We could not add that email address to the waiting list. Please go back, check the address and try again.</p>
+    <p>If it still does not work, email <a href="mailto:support@fise.tech">support@fise.tech</a> and we will add you.</p>
+    <a class="btn" href="../#waiting-list">Back to the waiting list</a>
+  </div>
+</main>
+<footer><div class="wrap"><p><a href="mailto:support@fise.tech">support@fise.tech</a> · <a href="../../privacy-policy-May2026.html">Privacy policy</a></p></div></footer>
+</body>
+</html>
