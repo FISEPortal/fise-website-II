@@ -277,6 +277,17 @@ footer p + p { margin-top: 4px; }
   .nav-long { display: none; }
   .ctas .btn { width: 100%; }
 }
+/* Waiting list */
+.waitlist .wrap { max-width: 760px; }
+.waitlist form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; justify-content: center; margin-top: 8px; }
+.waitlist .field { display: flex; flex-direction: column; gap: 6px; flex: 1 1 320px; max-width: 420px; text-align: left; }
+.waitlist label { font-size: 15px; font-weight: 600; color: var(--ink); }
+.waitlist input[type="email"] { min-height: 52px; padding: 12px 16px; font: inherit; color: var(--ink); background: #fff; border: 2px solid #94A3B8; border-radius: 10px; }
+.waitlist input[type="email"]:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-color: var(--brand); }
+.waitlist button { border: 0; cursor: pointer; font-family: inherit; }
+.waitlist .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.waitlist .note { font-size: 15px; color: var(--body); max-width: 60ch; margin: 24px auto 0; }
+@media (max-width: 720px) { .waitlist form .btn { width: 100%; } .waitlist .field { max-width: none; } }
 @media (min-width: 721px) { .nav-short { display: none; } }
 </style>
 </head>
@@ -537,6 +548,28 @@ footer p + p { margin-top: 4px; }
   </div>
 </section>
 
+<!-- WAITING LIST -->
+<section class="white waitlist" id="waiting-list">
+  <div class="wrap center">
+    <div class="head center">
+      <p class="eyebrow">Waiting list</p>
+      <h2 class="h2">Get access when ConsentAuth launches</h2>
+      <p class="lead">Join the waiting list, and we will email you when you can sign up.</p>
+    </div>
+    <form action="https://fise-waitlist.flat-mud-eb74.workers.dev/join" method="post">
+      <div class="field">
+        <label for="waitlist-email">Email address</label>
+        <input id="waitlist-email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="waitlist-note">
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="waitlist-website">Leave this field empty</label>
+        <input id="waitlist-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <button class="btn btn-primary" type="submit">Join the waiting list</button>
+    </form>
+    <p class="note" id="waitlist-note">We will use your email address to tell you when ConsentAuth launches and to send you news and offers from FISE. To opt out at any time, email <a href="mailto:support@fise.tech">support@fise.tech</a>. Read our <a href="../privacy-policy-May2026.html">Privacy policy</a>.</p>
+  </div>
+</section>
 
 </main>
 

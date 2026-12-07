@@ -1,0 +1,21 @@
+# The ConsentAuth waiting list Worker. Deployed by .github/workflows/waiting-list.yml when this folder changes on main.
+name = "fise-waitlist"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+# No custom domain: the Worker answers at https://fise-waitlist.<account subdomain>.workers.dev
+
+[vars]
+SITE_ORIGIN = "https://fise.tech"
+ALLOWED_ORIGINS = "https://fise.tech"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fise-waitlist"
+# Filled in by the deploy workflow from the GitHub Actions variable CLOUDFLARE_D1_DATABASE_ID.
+database_id = "local-only"
+migrations_dir = "migrations"
+
+[observability]
+# Cloudflare's request logs for this Worker stay off, so no IP addresses are kept in them.
+enabled = false
