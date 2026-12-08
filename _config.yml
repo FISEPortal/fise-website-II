@@ -6,12 +6,6 @@ url: https://fise.tech
 baseurl: ""
 lang: en_US
 
-plugins:
-  - jekyll-feed
-
-feed:
-  path: articles/feed.xml
-
 # Every file in _posts is an article, published at /articles/<file name without the date>/
 defaults:
   - scope:
