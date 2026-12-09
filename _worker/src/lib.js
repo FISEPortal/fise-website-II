@@ -3,7 +3,7 @@
 
 // Change NOTICE_VERSION whenever the wording next to the form changes, so each sign-up
 // records which wording the person saw.
-export const NOTICE_VERSION = "2026-12-07";
+export const NOTICE_VERSION = "2026-12-09";
 
 const MAX_EMAIL_LENGTH = 254;
 // Something@something.something, with no spaces. The browser checks the format too.
