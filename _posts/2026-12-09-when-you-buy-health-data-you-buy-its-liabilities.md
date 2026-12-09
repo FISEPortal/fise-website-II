@@ -39,19 +39,19 @@ The lawsuits allege that Tempus received the data, trained its AI on it, then li
       <span class="step">2 · Acquired</span>
       <span class="who">Tempus AI</span>
       <p class="what">Buys Ambry. The complaint says Tempus required Ambry to hand over the data.</p>
-      <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No written authorization, per the complaint</span>
+      <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No written authorization, per complaint</span>
     </li>
     <li class="s3">
       <span class="step">3 · Trained</span>
       <span class="who">AI models</span>
       <p class="what">The data is used to train AI models.</p>
-      <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No authorization for AI training, per the complaint</span>
+      <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No authorization for AI training, per complaint</span>
     </li>
     <li class="s4">
       <span class="step">4 · Licensed</span>
       <span class="who">70+ partners, including AstraZeneca</span>
       <p class="what">The data is licensed in deals totaling $1.1 billion.</p>
-      <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No authorization for licensing, per the complaint</span>
+      <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No authorization for licensing, per complaint</span>
     </li>
   </ol>
   <p class="flow-note">Steps 2 to 4 are based on allegations in pending class actions.</p>
