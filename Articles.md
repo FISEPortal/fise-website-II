@@ -1,6 +1,6 @@
 # Articles on fise.tech: rules and styles
 
-Read this file before writing or changing an article. It records the decisions made for the first article, *When You Buy Health Data, You Buy Its Liabilities* (Dec 2026). This file is not published: `_config.yml` excludes it.
+Read this file before writing or changing an article. It records the decisions made for the first article, *Before You Train AI on Health Data, Verify the Permission* (Dec 2026; first published as *When You Buy Health Data, You Buy Its Liabilities*). This file is not published: `_config.yml` excludes it.
 
 ## Publishing
 
@@ -25,6 +25,11 @@ Read this file before writing or changing an article. It records the decisions m
    ```
    Add `published: false` to keep an article off the site.
 3. Put the article's images in `images/articles/`.
+4. **Changing a title or address:** the address comes from the file name. To change it, rename the file and add the old address under `redirect_from:` in the front matter, so links already shared keep working:
+   ```yaml
+   redirect_from:
+     - /articles/old-short-title/
+   ```
 
 ## Layout and style
 

@@ -6,6 +6,12 @@ url: https://fise.tech
 baseurl: ""
 lang: en_US
 
+# Old article addresses redirect to the new ones (redirect_from in an article's front matter).
+plugins:
+  - jekyll-redirect-from
+redirect_from:
+  json: false
+
 # Every file in _posts is an article, published at /articles/<file name without the date>/
 defaults:
   - scope:
