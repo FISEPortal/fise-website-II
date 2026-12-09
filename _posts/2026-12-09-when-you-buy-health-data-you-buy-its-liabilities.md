@@ -68,3 +68,13 @@ If you plan to buy or sell health data, or license healthcare AI models, ask you
 ## Verifiable permission before AI training
 
 ConsentAuth records verifiable permission per record and per dataset, from onboarding to data share, before it goes into AI training or research. That way, permission travels with the data for each transfer and use, so you and your partners can show where each permission came from.
+
+## Sources
+
+1. [Dozens of states sue to block the sale of 23andMe data](https://www.npr.org/2025/06/10/nx-s1-5429041/23andme-states-lawsuit-genetic-data), NPR, June 10, 2025.
+2. [Attorney General Bailey Secures Privacy Protections In Sale Of 23andMe To Nonprofit Entity](https://ago.mo.gov/attorney-general-bailey-secures-privacy-protections-in-sale-of-23andme-to-nonprofit-entity/), Missouri Attorney General, July 2, 2025.
+3. [Healthcare AI Firm Sued Over Alleged Unlawful Disclosures of Genetic Data](https://www.hipaajournal.com/tempus-ai-class-action-alawsuit-genetic-data-disclosures/), The HIPAA Journal, April 23, 2026.
+4. [AI Company’s Acquisition of Genetic Testing Firm Sparks Landmark Privacy Lawsuit – What Employers and MedTech Should Know](https://www.jdsupra.com/legalnews/ai-company-s-acquisition-of-genetic-3569094/), Fisher Phillips on JD Supra, April 22, 2026.
+5. [Recent Class Actions Expose Data Privacy Risk in Acquisitions in Healthcare and Healthcare AI](https://www.proskauer.com/blog/recent-class-actions-expose-data-privacy-risk-in-acquisitions-in-healthcare-and-healthcare-ai), Proskauer, July 16, 2026.
+6. *Barone v. Tempus AI, Inc.*, No. 1:26-cv-03516 (N.D. Ill., complaint filed March 30, 2026).
+{: .sources}

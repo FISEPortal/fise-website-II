@@ -134,3 +134,6 @@ footer p + p { margin-top: 4px; }
 /* Graphic card background: light blue */
 .flow { background: #E0F2FE; border-color: #BAE6FD; }
 .flow .flow-note { color: #475569; }
+/* Sources list at the end of an article */
+.prose ol.sources { font-size: 15px; line-height: 1.55; color: var(--body); }
+.prose ol.sources li + li { margin-top: .5em; }
