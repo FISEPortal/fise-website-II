@@ -87,3 +87,66 @@ footer p + p { margin-top: 4px; }
   .nav-long { display: none; }
 }
 @media (min-width: 721px) { .nav-short { display: none; } }
+
+/* Graphic: how permission moves along a data chain (used in articles) */
+.flow { margin: 2em 0; padding: 28px 24px 24px; background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+.flow .flow-title { font-family: var(--heading); color: var(--ink); font-size: 20px; font-weight: 700; margin: 0 0 20px; letter-spacing: -0.01em; }
+.flow ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; counter-reset: f; }
+.flow li { position: relative; display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.flow li + li { margin-top: 0; }
+.flow li + li::before { content: ""; position: absolute; left: -24px; top: 22px; width: 20px; height: 2px; background: #94A3B8; }
+.flow li + li::after { content: ""; position: absolute; left: -10px; top: 18px; border: 5px solid transparent; border-left: 6px solid #94A3B8; }
+.flow .step { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); }
+.flow .who { font-family: var(--heading); color: var(--ink); font-size: 17px; font-weight: 700; line-height: 1.25; }
+.flow .what { font-size: 15px; line-height: 1.5; color: var(--body); margin: 0; }
+.flow .perm { margin-top: auto; display: inline-flex; align-items: flex-start; gap: 6px; font-size: 13px; font-weight: 600; line-height: 1.35; padding: 8px 10px; border-radius: 10px; }
+.flow .perm.ok { color: #115E59; background: #F0FDFA; border: 1px solid #99F6E4; }
+.flow .perm.missing { color: #991B1B; background: #FEF2F2; border: 1px dashed #F87171; }
+.flow .perm svg { flex: none; margin-top: 1px; }
+.flow .flow-note { margin: 20px 0 0; font-size: 13px; color: var(--muted); }
+@media (max-width: 720px) {
+  .flow { padding: 22px 16px 18px; }
+  .flow ol { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .flow li + li::before { left: 20px; top: -20px; width: 2px; height: 14px; }
+  .flow li + li::after { left: 16px; top: -8px; border: 5px solid transparent; border-top: 6px solid #94A3B8; }
+}
+/* Graphic step colors: risk rises from green to red */
+.flow ol { gap: 22px; }
+.flow li { padding: 16px; border-radius: 12px; }
+.flow li + li::before { left: -20px; top: 38px; width: 16px; }
+.flow li + li::after { left: -8px; top: 34px; }
+.flow li.s1 { background: #166534; color: #fff; }
+.flow li.s2 { background: #FDE047; color: #422006; }
+.flow li.s3 { background: #F97316; color: #431407; }
+.flow li.s4 { background: #B91C1C; color: #fff; }
+.flow li .step, .flow li .who, .flow li .what { color: inherit; }
+.flow li .perm, .flow li .perm.ok, .flow li .perm.missing { background: rgba(255,255,255,.94); border: 0; color: #1E293B; }
+.flow li .perm.ok svg { color: #166534; }
+.flow li .perm.missing svg { color: #B91C1C; }
+@media (max-width: 720px) {
+  .flow ol { gap: 24px; }
+  .flow li + li::before { left: 24px; top: -20px; width: 2px; height: 14px; }
+  .flow li + li::after { left: 20px; top: -8px; }
+}
+/* Lead image at the top of an article */
+.prose .lead-image { margin: 0 0 2em; }
+.prose .lead-image img { display: block; width: 100%; max-width: 440px; margin: 0 auto; border-radius: 16px; border: 1px solid var(--line); }
+/* Graphic card background: light blue */
+.flow { background: #E0F2FE; border-color: #BAE6FD; }
+.flow .flow-note { color: #475569; }
+/* Sources list at the end of an article */
+.prose ol.sources { font-size: 15px; line-height: 1.55; color: var(--body); }
+.prose ol.sources li + li { margin-top: .5em; }
+/* Graphic: wider than the text column on large screens */
+.nowrap { white-space: nowrap; }
+@media (min-width: 900px) {
+  .prose .flow { width: min(1080px, calc(100vw - 64px)); position: relative; left: 50%; transform: translateX(-50%); }
+}
+@media print {
+  .prose .flow { width: auto; left: 0; transform: none; }
+}
+/* Graphic: two steps per row on mid-size screens, so badges keep their phrases on one line */
+@media (min-width: 721px) and (max-width: 899px) {
+  .flow ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .flow li:nth-child(3)::before, .flow li:nth-child(3)::after { display: none; }
+}
