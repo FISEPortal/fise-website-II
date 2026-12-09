@@ -47,6 +47,7 @@ Read this file before writing or changing an article. It records the decisions m
 - **No feed, no comments, no embeds:**
   - Nothing that loads outside scripts, fonts or trackers, and nothing that sets cookies. The privacy policy says fise.tech sets no cookies.
   - Host any video on fise.tech itself, not on YouTube.
+- **The title must point to a solution, not only name the problem.** For example, "Before You Train AI on Health Data, Verify the Permission", not "When You Buy Health Data, You Buy Its Liabilities". The solution must follow the wording rules below: no promised outcomes, and no "proof", "prove" or "guarantees".
 - **Writing style:**
   - plain American English and short sentences;
   - the article title in Title Case;
