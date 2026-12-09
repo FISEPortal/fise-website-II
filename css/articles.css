@@ -150,3 +150,7 @@ footer p + p { margin-top: 4px; }
   .flow ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flow li:nth-child(3)::before, .flow li:nth-child(3)::after { display: none; }
 }
+/* Section headings: the same space above as between paragraphs (headings already separate sections) */
+.prose h2 { margin-top: 0.66em; }
+.prose h3 { margin-top: 0.86em; }
+.prose > h2 + *, .prose > h3 + * { margin-top: 0.6em; }
