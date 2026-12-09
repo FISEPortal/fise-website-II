@@ -110,3 +110,21 @@ footer p + p { margin-top: 4px; }
   .flow li + li::before { left: 20px; top: -20px; width: 2px; height: 14px; }
   .flow li + li::after { left: 16px; top: -8px; border: 5px solid transparent; border-top: 6px solid #94A3B8; }
 }
+/* Graphic step colors: risk rises from green to red */
+.flow ol { gap: 22px; }
+.flow li { padding: 16px; border-radius: 12px; }
+.flow li + li::before { left: -20px; top: 38px; width: 16px; }
+.flow li + li::after { left: -8px; top: 34px; }
+.flow li.s1 { background: #166534; color: #fff; }
+.flow li.s2 { background: #FDE047; color: #422006; }
+.flow li.s3 { background: #F97316; color: #431407; }
+.flow li.s4 { background: #B91C1C; color: #fff; }
+.flow li .step, .flow li .who, .flow li .what { color: inherit; }
+.flow li .perm, .flow li .perm.ok, .flow li .perm.missing { background: rgba(255,255,255,.94); border: 0; color: #1E293B; }
+.flow li .perm.ok svg { color: #166534; }
+.flow li .perm.missing svg { color: #B91C1C; }
+@media (max-width: 720px) {
+  .flow ol { gap: 24px; }
+  .flow li + li::before { left: 24px; top: -20px; width: 2px; height: 14px; }
+  .flow li + li::after { left: 20px; top: -8px; }
+}
