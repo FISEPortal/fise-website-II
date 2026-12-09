@@ -18,6 +18,8 @@ The message was clear. Genetic data doesn't lose its privacy protections when it
 
 Tempus AI bought Ambry Genetics, and patients' genetic data came with the deal. Tempus didn't collect that data. It acquired it.
 
+The people suing are patients who gave their genetic information to Ambry for testing, including hereditary cancer testing. One complaint says the acquisition added about 3 million genomic sequences from those patients to Tempus's data.
+
 Class actions filed this year claim that Tempus then used the data to train AI models and licensed it to clients in deals totaling $1.1 billion, without patients' knowledge or written consent. The acquisition agreement allegedly stated that no additional notice or consent was required.
 
 Tempus now faces claims under genetic and health privacy laws in Illinois, California, Oregon, New Hampshire, and New York. The company that received the data and then trained on it is the one being sued.
@@ -57,7 +59,7 @@ The lawsuits allege that Tempus received the data, trained its AI on it, then li
 
 ## The liability can keep moving downstream
 
-The exposure may not stop with Tempus. AstraZeneca licensed the data from Tempus and was also named in the complaint, which alleges it aided and abetted the disclosures. Tempus has allegedly licensed the data to more than 70 pharmaceutical and biotech partners.
+The exposure may not stop with Tempus. AstraZeneca licensed the data from Tempus and was also named in a complaint, *Barone v. Tempus AI*, which alleges it aided and abetted the disclosures. According to the complaint, an April 2025 agreement, signed soon after Tempus closed the Ambry deal, gave AstraZeneca access to more than 300 petabytes of data, including Ambry's, to build an AI model. The complaint says AstraZeneca paid a significant share of the computing costs to train that model, received a copy of it, and knew or should have known that genetic data on that scale required each person's authorization. Tempus has allegedly licensed the data to more than 70 pharmaceutical and biotech partners.
 
 ## Data moves, but permission is often absent
 
