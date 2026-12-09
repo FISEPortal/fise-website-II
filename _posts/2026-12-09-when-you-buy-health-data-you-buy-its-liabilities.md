@@ -33,12 +33,12 @@ The lawsuits allege that Tempus received the data, trained its AI on it, then li
       <span class="step">1 · Collected</span>
       <span class="who">Ambry Genetics</span>
       <p class="what">Patients' genetic data is collected for testing.</p>
-      <span class="perm ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Permission given to the collector</span>
+      <span class="perm ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Permission for testing only</span>
     </li>
     <li class="s2">
       <span class="step">2 · Acquired</span>
       <span class="who">Tempus AI</span>
-      <p class="what">Buys Ambry. The data comes with the deal.</p>
+      <p class="what">Buys Ambry. The complaint says Tempus required Ambry to hand over the data.</p>
       <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Notice or consent not verifiable</span>
     </li>
     <li class="s3">
