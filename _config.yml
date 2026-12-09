@@ -14,3 +14,16 @@ defaults:
     values:
       layout: article
       permalink: /articles/:title/
+
+# Not published. Setting exclude replaces the defaults, so they are listed too
+# (Jekyll's own, plus CNAME from GitHub Pages), then Articles.md (notes for writing articles).
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - CNAME
+  - Articles.md
