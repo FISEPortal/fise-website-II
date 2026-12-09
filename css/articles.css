@@ -87,3 +87,26 @@ footer p + p { margin-top: 4px; }
   .nav-long { display: none; }
 }
 @media (min-width: 721px) { .nav-short { display: none; } }
+
+/* Graphic: how permission moves along a data chain (used in articles) */
+.flow { margin: 2em 0; padding: 28px 24px 24px; background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+.flow .flow-title { font-family: var(--heading); color: var(--ink); font-size: 20px; font-weight: 700; margin: 0 0 20px; letter-spacing: -0.01em; }
+.flow ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; counter-reset: f; }
+.flow li { position: relative; display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.flow li + li { margin-top: 0; }
+.flow li + li::before { content: ""; position: absolute; left: -24px; top: 22px; width: 20px; height: 2px; background: #94A3B8; }
+.flow li + li::after { content: ""; position: absolute; left: -10px; top: 18px; border: 5px solid transparent; border-left: 6px solid #94A3B8; }
+.flow .step { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); }
+.flow .who { font-family: var(--heading); color: var(--ink); font-size: 17px; font-weight: 700; line-height: 1.25; }
+.flow .what { font-size: 15px; line-height: 1.5; color: var(--body); margin: 0; }
+.flow .perm { margin-top: auto; display: inline-flex; align-items: flex-start; gap: 6px; font-size: 13px; font-weight: 600; line-height: 1.35; padding: 8px 10px; border-radius: 10px; }
+.flow .perm.ok { color: #115E59; background: #F0FDFA; border: 1px solid #99F6E4; }
+.flow .perm.missing { color: #991B1B; background: #FEF2F2; border: 1px dashed #F87171; }
+.flow .perm svg { flex: none; margin-top: 1px; }
+.flow .flow-note { margin: 20px 0 0; font-size: 13px; color: var(--muted); }
+@media (max-width: 720px) {
+  .flow { padding: 22px 16px 18px; }
+  .flow ol { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .flow li + li::before { left: 20px; top: -20px; width: 2px; height: 14px; }
+  .flow li + li::after { left: 16px; top: -8px; border: 5px solid transparent; border-top: 6px solid #94A3B8; }
+}
