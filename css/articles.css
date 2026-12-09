@@ -131,3 +131,6 @@ footer p + p { margin-top: 4px; }
 /* Lead image at the top of an article */
 .prose .lead-image { margin: 0 0 2em; }
 .prose .lead-image img { display: block; width: 100%; max-width: 440px; margin: 0 auto; border-radius: 16px; border: 1px solid var(--line); }
+/* Graphic card background: light blue */
+.flow { background: #E0F2FE; border-color: #BAE6FD; }
+.flow .flow-note { color: #475569; }
