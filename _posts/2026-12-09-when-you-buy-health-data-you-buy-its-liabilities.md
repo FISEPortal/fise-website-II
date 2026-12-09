@@ -39,7 +39,7 @@ The lawsuits allege that Tempus received the data, trained its AI on it, then li
       <span class="step">2 · Acquired</span>
       <span class="who">Tempus AI</span>
       <p class="what">Buys Ambry. The complaint says Tempus required Ambry to hand over the data.</p>
-      <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No written authorization, per complaint</span>
+      <span class="perm missing"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No authorization, per complaint</span>
     </li>
     <li class="s3">
       <span class="step">3 · Trained</span>
