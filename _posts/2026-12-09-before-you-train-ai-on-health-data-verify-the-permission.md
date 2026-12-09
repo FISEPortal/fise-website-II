@@ -16,7 +16,7 @@ In 2025, 27 states and the District of Columbia went to court to block 23andMe f
 
 The message was clear. Genetic data doesn't lose its privacy protections when it changes owners. If anything, the privacy risk goes up when data changes hands, because the sale itself draws more scrutiny.
 
-## Tempus AI is now being sued over data it acquired
+## Tempus AI sued over data it acquired
 
 Tempus AI bought Ambry Genetics, and patients' genetic data came with the deal. Tempus didn't collect that data. It acquired it.
 
