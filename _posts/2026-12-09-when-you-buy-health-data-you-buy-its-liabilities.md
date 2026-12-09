@@ -1,7 +1,7 @@
 ---
 title: When You Buy Health Data, You Buy Its Liabilities
 description: Companies that buy health data or license healthcare AI models should look closely at what they're getting. Some of the lessons are already playing out in court.
-image: /images/articles/health-data-liabilities.jpg
+image: /images/articles/health-data-liabilities-share.png
 ---
 
 <figure class="lead-image"><img src="/images/articles/health-data-liabilities.jpg" width="766" height="962" alt="Data buyers and AI licensees beware. Genetic data changed hands. Now the buyer is being sued, and one complaint named a licensee. ConsentAuth by FISE Technologies."></figure>
