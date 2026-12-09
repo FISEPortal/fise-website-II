@@ -59,7 +59,7 @@ The lawsuits allege that Tempus received the data, trained its AI on it, then li
   <p class="flow-note">Steps 2 to 4 are based on allegations in pending class actions.</p>
 </figure>
 
-## The liability can keep moving downstream
+## The liability moves downstream
 
 The exposure may not stop with Tempus. AstraZeneca licensed the data from Tempus and was also named in a complaint, *Barone v. Tempus AI*, which alleges it aided and abetted the disclosures. According to the complaint, an April 2025 agreement, signed soon after Tempus closed the Ambry deal, gave AstraZeneca access to more than 300 petabytes of data, including Ambry's, to build an AI model. The complaint says AstraZeneca paid a significant share of the computing costs to train that model, received a copy of it, and knew or should have known that genetic data on that scale required each person's authorization. Tempus has allegedly licensed the data to more than 70 pharmaceutical and biotech partners.
 
