@@ -16,7 +16,7 @@ In 2025, 27 states and the District of Columbia went to court to block 23andMe f
 
 The message was clear. Genetic data doesn't lose its privacy protections when it changes owners. If anything, the privacy risk goes up when data changes hands, because the sale itself draws more scrutiny.
 
-## Tempus AI is now being sued over data it acquired
+## Tempus AI sued over data it acquired
 
 Tempus AI bought Ambry Genetics, and patients' genetic data came with the deal. Tempus didn't collect that data. It acquired it.
 
@@ -59,11 +59,11 @@ The lawsuits allege that Tempus received the data, trained its AI on it, then li
   <p class="flow-note">Steps 2 to 4 are based on allegations in pending class actions.</p>
 </figure>
 
-## The liability can keep moving downstream
+## The liability moves downstream
 
 The exposure may not stop with Tempus. AstraZeneca licensed the data from Tempus and was also named in a complaint, *Barone v. Tempus AI*, which alleges it aided and abetted the disclosures. According to the complaint, an April 2025 agreement, signed soon after Tempus closed the Ambry deal, gave AstraZeneca access to more than 300 petabytes of data, including Ambry's, to build an AI model. The complaint says AstraZeneca paid a significant share of the computing costs to train that model, received a copy of it, and knew or should have known that genetic data on that scale required each person's authorization. Tempus has allegedly licensed the data to more than 70 pharmaceutical and biotech partners.
 
-## Data moves, but permission is often absent
+## Data travels without its permission, liability spikes
 
 This is how health data moves today. It changes hands from company to company, and the permission often stays behind with the original collector, if there were adequate permissions in the first place. Once you train an AI model on data you received, every missing permission becomes your exposure and your responsibility, first from having received the data and then from training on it.
 
