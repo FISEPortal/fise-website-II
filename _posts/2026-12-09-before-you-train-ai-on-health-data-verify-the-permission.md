@@ -1,6 +1,6 @@
 ---
 title: Before You Train AI on Health Data, Verify the Permission
-description: Companies that buy health data or license healthcare AI models should look closely at what they're getting. Some of the lessons are already playing out in court.
+description: For companies that buy health data or train their AI models, Tempus AI is a lesson playing out in several court cases.
 image: /images/articles/health-data-liabilities-share.png
 redirect_from:
   - /articles/when-you-buy-health-data-you-buy-its-liabilities/
@@ -8,7 +8,7 @@ redirect_from:
 
 <figure class="lead-image"><img src="/images/articles/health-data-liabilities.jpg" width="766" height="962" alt="Data buyers and AI licensees beware. Genetic data changed hands. Now the buyer is being sued, and one complaint named a licensee. ConsentAuth by FISE Technologies."></figure>
 
-Companies that buy health data or license healthcare AI models should look closely at what they're getting. Some of the lessons are already playing out in court.
+For companies that buy health data or train their AI models, Tempus AI is a lesson playing out in several court cases.
 
 ## The 23andMe warning
 
