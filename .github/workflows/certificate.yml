@@ -22,6 +22,7 @@ jobs:
     timeout-minutes: 10
     env:
       GH_TOKEN: ${{ github.token }}
+      MIN_DAYS: "9999" # test only
       GH_REPO: ${{ github.repository }}
       TITLE: "fise.tech: certificate or DNS problem"
     steps:
@@ -51,6 +52,7 @@ jobs:
             exit 0
           fi
           {
+            echo "**This is a test of the alert. Nothing is wrong with the site.**"; echo
             cat report.md
             echo
             echo "What to do:"
