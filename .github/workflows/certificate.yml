@@ -44,7 +44,7 @@ jobs:
           OUTCOME: ${{ steps.check.outcome }}
         run: |
           cat report.md >> "$GITHUB_STEP_SUMMARY"
-          number=$(gh issue list --state open --author "app/github-actions" --limit 100 --json number,title \
+          number=$(gh api "repos/$GH_REPO/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
             --jq 'map(select(.title == env.TITLE))[0].number // empty')
           if [ "$OUTCOME" = success ]; then
             [ -z "$number" ] || gh issue close "$number" --comment "All checks pass again."
